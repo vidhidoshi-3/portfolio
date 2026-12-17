@@ -193,7 +193,7 @@ const experiences = [
 ];
 
 function safeUrl(url) {
-  return /^https?:\/\//i.test(url || "") ? url : null;
+  return /^(https?:\/\/|assets\/)/i.test(url || "") ? url : null;
 }
 
 const projectList = document.getElementById("project-list");
